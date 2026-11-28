@@ -73,11 +73,11 @@
     "denops-vim": {
       "flake": false,
       "locked": {
-        "lastModified": 1793427218,
-        "narHash": "sha256-BudkfHkqqtlLOB1C4eoMGoaV33U26Wubi17lVdDcHJM=",
+        "lastModified": 1795901225,
+        "narHash": "sha256-v40fEl7ntxYfrcwLq4P8YcMEaGTWIdD3jPfOfQ/owDU=",
         "owner": "vim-denops",
         "repo": "denops.vim",
-        "rev": "121d53056bb1e3705796559eb9881417928cf9a5",
+        "rev": "eda22805e56f5b0aceaf7c28d529124ac9df27dc",
         "type": "github"
       },
       "original": {
@@ -153,11 +153,11 @@
     "dpp-vim": {
       "flake": false,
       "locked": {
-        "lastModified": 1795568047,
-        "narHash": "sha256-rqc6vSvws5hjItuK7XkUC0/0+k7GuO75mjca/3Kc/iQ=",
+        "lastModified": 1795906903,
+        "narHash": "sha256-rmA1R+A6jT+fr4N03YDyyxyFpB4dE3+Pt88AKtSCAMY=",
         "owner": "Shougo",
         "repo": "dpp.vim",
-        "rev": "26558ebeb86ae0dc545fa1139e6efece0ee1dad7",
+        "rev": "abc922cb78cda8cb37ad003bcd0c30caa56a4289",
         "type": "github"
       },
       "original": {
@@ -544,11 +544,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795371335,
-        "narHash": "sha256-oa2P5WZer1A4wuhatl92JyHHEjrrOdIyuvTuI5LUi9Q=",
+        "lastModified": 1795440876,
+        "narHash": "sha256-GW51Kwk3zVCD7/XRciUxdV0DIG+1RueWLbfdng2Y5Ss=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "619c39f6eac5d1ed6b8f073a9414baf7034b2356",
+        "rev": "332be32d7d0c4a8958a51915e145e99171b16107",
         "type": "github"
       },
       "original": {
