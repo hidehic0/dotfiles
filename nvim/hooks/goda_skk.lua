@@ -1,7 +1,7 @@
 -- lua_source {{{
 vim.g["goda_skk#config_dir"] = vim.fn.expand("$HOOK_DIR/goda-skk")
 
-vim.keymap.set({ "i", "c" }, "<C-j>", function()
+vim.keymap.set({ "i", "c", "t" }, "<C-j>", function()
   vim.fn["goda_skk#enable"]()
 end)
 
