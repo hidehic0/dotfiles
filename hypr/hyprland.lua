@@ -154,6 +154,9 @@ hl.config({
     enabled = true,
     force_zero_scaling = true,
   },
+  render = {
+    cm_auto_hdr = 0,
+  },
 
   dwindle = {
     force_split = 2,
