@@ -12,7 +12,7 @@ func main() {
 			skkserv.New(skkserv.Params{Addr: "localhost:1178"}),
 		},
 
-		UserDictionary: "~/.local/share/fcitx5/skk/user.dict",
+		UserDictionary: "~/.local/share/nvim/godaskk_userdict",
 
 		KanaTable: engine.RomTable.With(
 			azik_kanatable.Rules()...,
