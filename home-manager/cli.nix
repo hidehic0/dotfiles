@@ -22,7 +22,7 @@ in
       python314
       rust-bin.stable.latest.default
       nodejs_latest
-      llvmPackages_22.clang-tools
+      clang-tools
       ac-library
       fastfetch
       grim
