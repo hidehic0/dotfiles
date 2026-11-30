@@ -11,6 +11,7 @@ if hl.get_monitor("DP-1") then
     mode = "3840x2160@30",
     position = "auto",
     scale = 2,
+    bitdepth = 10,
   })
 
   edp1_settings.mirror = "DP-1"
