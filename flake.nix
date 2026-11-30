@@ -129,8 +129,8 @@
           src = ./.;
           hooks = {
             gitleaks = {
-              enable = false;
-              entry = "${pkgs.gitleaks}/bin/gitleaks protect --staged";
+              enable = true;
+              language = "system";
             };
           };
         };
