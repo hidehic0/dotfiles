@@ -53,7 +53,7 @@ export class Config extends BaseConfig {
           dup: "force",
           minAutoCompleteLength: 1,
           isVolatile: true,
-          hideTimeout: 300,
+          hideTimeout: 800,
         },
         cmdline: {
           mark: "[CMD]",
