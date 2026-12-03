@@ -131,10 +131,6 @@ require("obsidian-bridge").setup({
 '''
 
 [[plugins]]
-repo = "wakatime/vim-wakatime"
-on_event = "VimEnter"
-
-[[plugins]]
 repo = "akinsho/git-conflict.nvim"
 on_event = "BufReadPost"
 lua_source = '''
