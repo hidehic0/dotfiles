@@ -19,5 +19,8 @@
     "extends": [
       "schedule:daily"
     ]
-  }
+  },
+  "postUpdateOptions": [
+    "gomodTidy"
+  ]
 }
