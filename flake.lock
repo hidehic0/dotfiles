@@ -9,11 +9,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797296938,
-        "narHash": "sha256-PnPYVUCTzFsAPGMba2UiabvQCeFPRUUoNqcTnnrfM0w=",
+        "lastModified": 1797444711,
+        "narHash": "sha256-O8dDN9Rb5BihlPFPM5XusWQ2xXwYFX9lt6omr6tQQug=",
         "owner": "hidehic0",
         "repo": "acc_utils",
-        "rev": "8dcd11387c0caffed68bb939f4e8d313a33bbce6",
+        "rev": "51cba3d285c1af6ed5c6f23e308a3e41b123ae7b",
         "type": "github"
       },
       "original": {
