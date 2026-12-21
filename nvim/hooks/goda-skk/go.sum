@@ -1,8 +1,10 @@
-github.com/Shougo/goda-skk.vim v0.27.1 h1:FJ3Jdp9SAy2i8ET2crry/4VxluJkpHWrpih0gWuFksE=
-github.com/Shougo/goda-skk.vim v0.27.1/go.mod h1:ej9r5Jcz/1gLIvWG75ugOuwYR7ZBJEZd7AYI1TH4dTU=
-github.com/Shougo/goda.vim v0.17.0 h1:vgahiJksBIa4487cN0LyYLIFxzvZY9myNMfrv68tWT8=
-github.com/Shougo/goda.vim v0.17.0/go.mod h1:ohGPksso9XrqpdVRLS3TzoUtz2x3yMT8x+x+MnMpbM8=
+github.com/Shougo/goda-skk.vim v0.34.3 h1:y3GtBbP/M1GBiLgWk5auC70o/U0NT8Z4KnNKIkXX028=
+github.com/Shougo/goda-skk.vim v0.34.3/go.mod h1:hRawccDpIRAOmDlZzDMMGGzzo2jpPPmQlvA2l3eWkeE=
+github.com/Shougo/goda.vim v0.22.0 h1:L7u//+8PJO5dmFU4iUqV6HpVhrpjzfBpwrq+c5DCQO4=
+github.com/Shougo/goda.vim v0.22.0/go.mod h1:DWHjum6Tqu7XOwhFeZqVXloHSgjrI+TsaPaZ8vMnND4=
 github.com/hidehic0/skkeleton-azik-kanatable v0.0.0-20261113120027-f6d75ae70f5a h1:g7ve8bLzPgLEbcuNDSSbUgVWk6xo6eYxOm3afxP/ies=
 github.com/hidehic0/skkeleton-azik-kanatable v0.0.0-20261113120027-f6d75ae70f5a/go.mod h1:HeMPNN1XlEprEWacpOSbrnns7d0x7ZO/++v92D6wk3I=
-golang.org/x/text v0.44.0 h1:YItdp/mQNGnsmrgpcdA5yQ3bnRxCfo/Tj/iByGW9GGo=
-golang.org/x/text v0.44.0/go.mod h1:S4FR1waQ9LbjQTls97SyRjDaUUVkaM+cXwwuG/G+MwY=
+go.ymotongpoo.com/pbt v0.8.3 h1:QILJ4qDS8tw2II6MsJn03SD4ESraL4S0lGrnpcsqszw=
+go.ymotongpoo.com/pbt v0.8.3/go.mod h1:8KtxnDSoR8jBmKVtkWMNyqmf3+kjxE7E0A7yBeZD4Y0=
+golang.org/x/text v0.45.0 h1:cld7bVBlRl50y3P0xk8sJHwwJGrV9w1Nl2dBJV9SHvs=
+golang.org/x/text v0.45.0/go.mod h1:HyjXI45nxFL2/k49Jgo8aVuS9htpab6JRFtRaNntmaU=
