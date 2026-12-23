@@ -36,3 +36,4 @@ jobs:
           delete-branch: true
           add-paths: flake.lock
           token: ${{ steps.app-token.outputs.token }}
+          sign-commits: true
