@@ -28,6 +28,7 @@ jobs:
           private-key: ${{ secrets.HIDEHIC0_FLAKE_UPDATE_APP_PRIVATEKEY }}
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v8.1.4
+        id: create-pr
         with:
           title: "chore(deps): updated flake.lock"
           commit-message: "chore(deps): updated flake.lock"
@@ -37,3 +38,9 @@ jobs:
           add-paths: flake.lock
           token: ${{ steps.app-token.outputs.token }}
           sign-commits: true
+      - name: Enable auto-merge
+        if: steps.create-pr.outputs.pull-request-number != ''
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          PR_URL: ${{ steps.create-pr.outputs.pull-request-url }}
+        run: gh pr merge --auto --squash "$PR_URL"
