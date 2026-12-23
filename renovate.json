@@ -3,23 +3,10 @@
   "baseBranchPatterns": [
     "nixos"
   ],
-  "automerge": true,
+  "automerge": false,
   "extends": [
     "config:recommended",
-    "github>Omochice/renovate-config:deno"
   ],
-  "nix": {
-    "enabled": false
-  },
-  "lockFileMaintenance": {
-    "enabled": true,
-    "automergeSchedule": [
-      "at any time"
-    ],
-    "extends": [
-      "schedule:daily"
-    ]
-  },
   "postUpdateOptions": [
     "gomodTidy"
   ]

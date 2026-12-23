@@ -5,27 +5,27 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/update-nix-flake.yaml':
         - 'actions/checkout@v7.0.1'
+        - 'actions/create-github-app-token@v3.5.0'
         - 'cachix/install-nix-action@v32.1.1'
-        - 'crazy-max/ghaction-import-gpg@v7.0.0'
-        - 'stefanzweifel/git-auto-commit-action@v7.3.1'
+        - 'peter-evans/create-pull-request@v8.1.4'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
+    'actions/create-github-app-token@v3.5.0':
+        ref: 'v3.5.0'
+        commit: 'sha1-acaece7d8da19e4b5d04e168913c70a76932682e'
+        owner_id: 44036562
+        repo_id: 642580244
     'cachix/install-nix-action@v32.1.1':
         ref: 'v32.1.1'
         commit: 'sha1-f0447bf06aa65bf41cbcb8dc59be1676534b620c'
         owner_id: 36824654
         repo_id: 212301524
-    'crazy-max/ghaction-import-gpg@v7.0.0':
-        ref: 'v7.0.0'
-        commit: 'sha1-2dc316deee8e90f13e1a351ab510b4d5bc0c82cd'
-        owner_id: 1951866
-        repo_id: 260488959
-    'stefanzweifel/git-auto-commit-action@v7.3.1':
-        ref: 'v7.3.1'
-        commit: 'sha1-ba8f12b1ba51822476f48735ae8e6308bd9f8be6'
-        owner_id: 1080923
-        repo_id: 191163758
+    'peter-evans/create-pull-request@v8.1.4':
+        ref: 'v8.1.4'
+        commit: 'sha1-197560e40247a4a511e4a792e6dbcfbcabd37b03'
+        owner_id: 18365890
+        repo_id: 197176365
