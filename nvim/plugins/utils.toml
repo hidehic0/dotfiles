@@ -142,13 +142,3 @@ end,300)
 [[plugins]]
 repo = "vim-jp/vimdoc-ja"
 on_ft = "help"
-
-[[plugins]]
-repo = "kevinhwang91/nvim-ufo"
-depends = "nvim-treesitter"
-on_map = ["zR", "zo", "zc"]
-hooks_file = "$HOOK_DIR/nvim-ufo.lua"
-
-[[plugins]]
-repo = "kevinhwang91/promise-async"
-on_source = "nvim-ufo"
