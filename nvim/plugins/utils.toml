@@ -104,33 +104,6 @@ on_map = ["<C-x>", "<C-a>", "g<C-x>", "g<C-a>"]
 hooks_file = "$HOOK_DIR/dial.lua"
 
 [[plugins]]
-repo = "nvim-telescope/telescope.nvim"
-depends = ["plenary.nvim"]
-on_cmd = "Telescope"
-lua_source = '''
-require("telescope").setup({})
-'''
-
-[[plugins]]
-repo = "fdschmidt93/telescope-egrepify.nvim"
-
-[[plugins]]
-repo = "obsidian-nvim/obsidian.nvim"
-on_ft = "markdown"
-on_cmd = ["Obsidian"]
-on_map = ["<leader>oo"]
-depends = ["telescope.nvim", "telescope-egrepify.nvim", "obsidian-bridge.nvim"]
-hooks_file = "$HOOK_DIR/obsidian.lua"
-
-[[plugins]]
-repo = "oflisback/obsidian-bridge.nvim"
-lua_source = '''
-require("obsidian-bridge").setup({
-  scroll_sync = true,
-})
-'''
-
-[[plugins]]
 repo = "akinsho/git-conflict.nvim"
 on_event = "BufReadPost"
 lua_source = '''
