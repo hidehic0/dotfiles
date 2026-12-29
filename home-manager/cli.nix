@@ -20,6 +20,7 @@ in
       # btop
       fd
       python314
+      go
       rust-bin.stable.latest.default
       nodejs_latest
       clang-tools
