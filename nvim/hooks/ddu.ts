@@ -95,9 +95,6 @@ export class Config extends BaseConfig {
         register: {
           defaultAction: "yank",
         },
-        emoji: {
-          defaultAction: "yank",
-        },
         git_branch: { "defaultAction": "switch" },
         git_status: {
           defaultAction: "open",
@@ -112,9 +109,6 @@ export class Config extends BaseConfig {
 
       filterParams: {
         matcher_fzf: {
-          highlightMatched: "Title",
-        },
-        matcher_kensaku: {
           highlightMatched: "Title",
         },
       },
@@ -289,13 +283,6 @@ export class Config extends BaseConfig {
     //     },
     //   },
     // });
-
-    // 絵文字検索
-    args.contextBuilder.patchLocal("emoji", {
-      sources: [
-        { name: "emoji" },
-      ],
-    });
 
     // LSP
     // lsp_definition

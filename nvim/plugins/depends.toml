@@ -1,14 +1,11 @@
 [[plugins]]
-repo = "MunifTanjim/nui.nvim"
-
-[[plugins]]
-repo = "nvim-lua/plenary.nvim"
-
-[[plugins]]
 repo = "nvim-tree/nvim-web-devicons"
+rev = "1058ecdb7f3b6395dd464b02581ee0e4b1ff44d9"
 
 [[plugins]]
 repo = "tani/vim-artemis"
+rev = "ad7f79f77491b0af17d40d12a1a178d350d7d628"
 
 [[plugins]]
 repo = "nvim-neotest/nvim-nio"
+rev = "edcc181a875301dd21840189aa2f2f9ad69fc172"

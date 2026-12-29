@@ -5,10 +5,12 @@ hooks_file = "$HOOK_DIR/lualine.lua"
 
 [[plugins]]
 repo = "yavorski/lualine-macro-recording.nvim"
+rev = "e2dcf63ba74e6111b53e1520a4f8a17a3d7427a1"
 on_source = "lualine.nvim"
 
 [[plugins]]
 repo = "pnx/lualine-lsp-status"
+rev = "1218d51d4d0b8881a598a77e5d9f334ac31c6cc7"
 on_source = "lualine.nvim"
 
 [[plugins]]
@@ -57,14 +59,6 @@ on_map = "<leader>x"
 lua_source = '''
 require("trouble").setup()
 vim.keymap.set("n", "<leader>x","<Cmd>Trouble diagnostics toggle<CR>",{desc = "Diagnostics (Trouble)"})
-'''
-
-[[plugins]]
-repo = "folke/todo-comments.nvim"
-depends = "plenary.nvim"
-on_event = ["CursorMoved", "CursorMovedI"]
-lua_source = '''
-require("todo-comments").setup()
 '''
 
 [[plugins]]

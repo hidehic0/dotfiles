@@ -8,7 +8,6 @@ export class Config extends BaseConfig {
       "denippet",
       "file",
       "rg",
-      // "mocword",
       // "skkeleton",
     ];
     const default_converters = [
@@ -73,11 +72,6 @@ export class Config extends BaseConfig {
           mark: "[F]",
           isVolatile: true,
           forceCompletionPattern: "\S/\S*",
-        },
-        mocword: {
-          mark: "[MocWord]",
-          minAutoCompleteLength: 3,
-          maxItems: 5,
         },
         // skkeleton: {
         //   mark: "あ",

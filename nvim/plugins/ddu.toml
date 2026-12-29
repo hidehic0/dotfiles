@@ -13,10 +13,6 @@ repo = "Shougo/ddu-ui-filer"
 on_source = "ddu.vim"
 
 [[plugins]]
-repo = "4513ECHO/ddu-source-emoji"
-on_source = "ddu.vim"
-
-[[plugins]]
 repo = "Shougo/ddu-source-action"
 on_source = "ddu.vim"
 
@@ -50,6 +46,7 @@ on_source = "ddu.vim"
 
 [[plugins]]
 repo = "staticWagomU/ddu-source-patch_local"
+rev = "737d0852eb7d2e9e7f59b61f99cb54ea325b03b4"
 on_source = "ddu.vim"
 
 [[plugins]]
@@ -66,18 +63,17 @@ on_source = "ddu.vim"
 
 [[plugins]]
 repo = "yuki-yano/ddu-filter-fzf"
-on_source = "ddu.vim"
-
-[[plugins]]
-repo = "Milly/ddu-filter-kensaku"
+rev = "e968510d192260264cbd99431a2060fe9eb5f0ae"
 on_source = "ddu.vim"
 
 [[plugins]]
 repo = "uga-rosa/ddu-filter-converter_devicon"
+rev = "8bbf0a0457beb8defdd41abe0d6ea2fe877fa96c"
 on_source = "ddu.vim"
 
 [[plugins]]
 repo = "kyoh86/ddu-filter-converter_hl_dir"
+rev = "1726b2a6121b801d3178d9929c96f74277d2883b"
 on_source = "ddu.vim"
 
 [[plugins]]
@@ -86,10 +82,6 @@ on_source = "ddu.vim"
 
 [[plugins]]
 repo = "Shougo/ddu-column-filename"
-on_source = "ddu.vim"
-
-[[plugins]]
-repo = "tamago3keran/ddu-column-devicon_filename"
 on_source = "ddu.vim"
 
 [[plugins]]

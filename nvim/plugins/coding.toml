@@ -50,20 +50,22 @@ depends = "ddc-source-lsp"
 [[plugins]]
 repo = "creativenull/efmls-configs-nvim"
 on_source = "nvim-lspconfig"
+rev = "f145a2e8212a195d44c1430e76cbc96efb0afb08"
 
 [[plugins]]
 repo = "mfussenegger/nvim-dap"
-depends = "nvim-nio"
 on_map = ["<F5>", "<leader>b"]
 hooks_file = "$HOOK_DIR/nvim-dap.lua"
 
 [[plugins]]
 repo = "rcarriga/nvim-dap-ui"
+depends = "nvim-nio"
 on_source = "nvim-dap"
 
 [[plugins]]
 repo = "mfussenegger/nvim-dap-python"
 on_source = "nvim-dap"
+rev = "1808458eba2b18f178f990e01376941a42c7f93b"
 
 [[plugins]]
 repo = "numToStr/Comment.nvim"
@@ -74,7 +76,6 @@ require("Comment").setup()
 
 [[plugins]]
 repo = "Bekaboo/dropbar.nvim"
-extAttrs = { installerMinCommitDays = 30 }
 on_event = "LspAttach"
 lua_source = """
 require("dropbar").setup()
@@ -82,6 +83,7 @@ require("dropbar").setup()
 
 [[plugins]]
 repo = "kosayoda/nvim-lightbulb"
+rev = "b8c08c5f3b1586dfcdd9f34d7d54fe6982e01ac9"
 on_event = "LspAttach"
 lua_source = """
 require("nvim-lightbulb").setup({
@@ -97,34 +99,6 @@ require("nvim-lightbulb").setup({
   },
 })
 """
-
-[[plugins]]
-repo = "nvim-neotest/neotest"
-on_cmd = "Neotest"
-on_map = "<leader>st"
-depends = ["nvim-nio", "nvim-treesitter", "plenary.nvim"]
-lua_source = """
-vim.keymap.set("n", "<leader>st", "<CMD>Neotest summary<CR>", {desc = "open neotest"})
-require("neotest").setup({
-  log_level = vim.log.levels.DEBUG,
-  adapters = {
-    require("neotest-python")({
-      runner = "unittest",
-      python = vim.fn.trim(vim.fn.system("which python")),
-    }),
-    require("rustaceanvim.neotest"),
-  },
-})
-"""
-
-[[plugins]]
-repo = "nvim-neotest/neotest-python"
-on_source = "neotest"
-
-[[plugins]]
-repo = "mrcjkb/rustaceanvim"
-rev = "main"
-on_source = "neotest"
 
 [[plugins]]
 repo = "mason-org/mason.nvim"

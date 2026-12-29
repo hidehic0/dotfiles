@@ -10,10 +10,12 @@ on_source = "ddc.vim"
 
 [[plugins]]
 repo = "Shougo/pum.vim"
+rev = "5e8d57ca472e8b0cf08a1428233320dd1e1376a2"
 on_source = "ddc.vim"
 
 [[plugins]]
 repo = "LumaKernel/ddc-source-file"
+rev = "6a272050a64c53e9502e5910b0a02932bcf37ad4"
 on_source = "ddc.vim"
 
 [[plugins]]
@@ -33,10 +35,6 @@ repo = "Shougo/ddc-source-lsp"
 on_source = "ddc.vim"
 
 [[plugins]]
-repo = "Shougo/ddc-source-mocword"
-on_source = "ddc.vim"
-
-[[plugins]]
 repo = "Shougo/ddc-source-rg"
 on_source = "ddc.vim"
 
@@ -45,11 +43,8 @@ repo = "Shougo/ddc-source-shell-native"
 on_source = "ddc.vim"
 
 [[plugins]]
-repo = "uga-rosa/ddc-source-vsnip"
-on_source = "ddc.vim"
-
-[[plugins]]
 repo = "tani/ddc-fuzzy"
+rev = "095bc2c1dd1fb9ee4d35a2dbd3094f7346ac9594"
 on_source = "ddc.vim"
 
 [[plugins]]
@@ -66,6 +61,7 @@ on_source = "ddc.vim"
 
 [[plugins]]
 repo = "matsui54/ddc-postfilter_score"
+rev = "a757f4eca5bd604bd83bdb55e596ed1b82e11786"
 on_source = "ddc.vim"
 
 [[plugins]]
@@ -74,23 +70,18 @@ on_source = "ddc.vim"
 
 [[plugins]]
 repo = "uga-rosa/denippet.vim"
+rev = "9a19bb6ddcdeb7a60860ac27e180d6d400ab10c7"
 on_source = "ddc.vim"
 hooks_file = "$HOOK_DIR/denippet.lua"
 
 [[plugins]]
 repo = "rafamadriz/friendly-snippets"
+rev = "7a1c9f7897a4eb078b157a04c7af81e5869215b1"
 on_source = "denippet.vim"
-
-# [[plugins]]
-# repo = "matsui54/denops-popup-preview.vim"
-# depends = "denops.vim"
-# on_event = "InsertEnter"
-# hook_source = """
-# call popup_preview#enable()
-# """
 
 [[plugins]]
 repo = "ray-x/lsp_signature.nvim"
+rev = "1997451c4c9956a1380d8bea4b0e33ebdf07976e"
 on_event = "InsertEnter"
 lua_source = """
 vim.defer_fn(

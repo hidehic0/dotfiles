@@ -15,6 +15,8 @@ repo = "Shougo/dpp-protocol-git"
 
 [[plugins]]
 repo = "vim-denops/denops.vim"
+rev = "84763fef97f1bf59b6f12e5cafc26e7af523174d"
 
 [[plugins]]
 repo = "vim-denops/denops-shared-server.vim"
+rev = "829a7e7c9d1d534f71f471c3a4a312457ddecb63"
