@@ -49,6 +49,10 @@
     extensions = with pkgs; [
       gh-actions-lock
     ];
+
+    settings = {
+      pager = "delta";
+    };
   };
 
   home.packages = with pkgs; [
