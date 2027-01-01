@@ -73,6 +73,7 @@ local startup_commands = {
   "hyprpaper",
   "kdeconnect-indicator",
   "safeeyes",
+  "bitwarden --autostart",
 
   "easyeffects --gapplication-service",
 
