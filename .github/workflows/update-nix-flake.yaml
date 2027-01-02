@@ -27,7 +27,7 @@ jobs:
           app-id: ${{ secrets.HIDEHIC0_FLAKE_UPDATE_APP_APPID }}
           private-key: ${{ secrets.HIDEHIC0_FLAKE_UPDATE_APP_PRIVATEKEY }}
       - name: Create Pull Request
-        uses: peter-evans/create-pull-request@v8.1.4
+        uses: peter-evans/create-pull-request@v8.1.7
         id: create-pr
         with:
           title: "chore(deps): updated flake.lock"
